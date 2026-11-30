@@ -190,9 +190,14 @@ gcc -Wall -Wextra -std=c11 -Iinclude tests/test_suite.c src/student.c src/bst.c 
 For full academic documentation (architecture, algorithms, pseudocode, flowcharts, and complexity proofs), see [documentation/PROJECT_DOCUMENTATION.md](documentation/PROJECT_DOCUMENTATION.md).
 
 ---
+## Author
 
-## Author Information
+**Anuj Chandel**
 
-- **Project**: Student Record Search Engine (SRSE)
-- **Domain**: B.Tech CSE — Data Structures & Algorithms (DSA) Practical Project
-- **Language**: C (C11)
+- GitHub: [@codex-anu](https://github.com/codex-anu)
+
+B.Tech Computer Science & Engineering
+
+Project: Student Record Search Engine (SRSE)
+Domain: Data Structures and Algorithms
+Language: C
