@@ -198,6 +198,6 @@ For full academic documentation (architecture, algorithms, pseudocode, flowchart
 
 B.Tech Computer Science & Engineering
 
-Project: Student Record Search Engine (SRSE)
-Domain: Data Structures and Algorithms
-Language: C
+-Project: Student Record Search Engine (SRSE)
+-Domain: Data Structures and Algorithms
+-Language: C
