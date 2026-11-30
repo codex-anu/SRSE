@@ -24,7 +24,7 @@ The **Student Record Search Engine (SRSE)** manages student academic records in 
 
 ## Technologies Used
 
-- **Language**: C (ISO C11 standard)
+- **Language**: C 
 - **Compiler**: GCC (MinGW on Windows / GCC on Linux & macOS)
 - **Libraries**: Standard C Library (`stdio.h`, `stdlib.h`, `string.h`) and Windows high-resolution timer (`windows.h`)
 - **Storage**: Binary File I/O (`fopen`, `fread`, `fwrite`)
